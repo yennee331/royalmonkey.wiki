@@ -1,6 +1,6 @@
 ## WELCOME TO THE ROYALMONKEY_WIKI!
 
-
+Welcome to the egg catcher game wiki!
 ## FEATURES
 
 Dynamic Gameplay: Enjoy fast-paced action as eggs and bombs fall from the top of the screen.
