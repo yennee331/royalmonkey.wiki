@@ -15,6 +15,7 @@ Colorful Graphics: Features a visually appealing interface with various egg colo
 
 Responsive Controls: Use the arrow keys to move the catcher left and right to intercept falling objects.
 
-## INSTALLATION
+## CONTROL
 
-You can download our file in the repository. After doing that, open it in the Visual Studio Code or Python and open the file. Select the file u downloaded and u can play our game!
+Left Arrow Key: Move the catcher left.
+Right Arrow Key: Move the catcher right.
